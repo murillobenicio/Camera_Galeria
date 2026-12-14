@@ -1,50 +1,26 @@
-# Welcome to your Expo app 👋
+# Câmera e galeria
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicativo mobile que alterna entre as câmeras do dispositivo e exibe miniaturas das mídias organizadas por álbum.
 
-## Get started
+## Funcionalidades
 
-1. Install dependencies
+- Pré-visualização da câmera frontal ou traseira.
+- Solicitação de permissões para a câmera e a biblioteca de mídia.
+- Listagem de álbuns com contagem de itens e miniaturas.
 
-   ```bash
-   npm install
-   ```
+## Tecnologias
 
-2. Start the app
+TypeScript, React Native, Expo SDK 51, Expo Router, Expo Camera e Expo Media Library.
 
-   ```bash
-    npx expo start
-   ```
+## Como executar
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+Com Node.js e npm instalados, execute:
 
 ```bash
-npm run reset-project
+git clone https://github.com/murillobenicio/Camera_Galeria.git
+cd Camera_Galeria
+npm ci
+npm start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Use um dispositivo compatível com o Expo SDK 51 que tenha câmera e fotos na galeria. Permita o acesso aos dois recursos quando o aplicativo solicitar.
